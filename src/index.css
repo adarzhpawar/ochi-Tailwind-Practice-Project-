@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: "Head";
+    src: url("./assets/fonts/FoundersGrotesk-Semibold.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "SubHead";
+    src: url("./assets/fonts/NeueMontreal-Regular.woff2") format("woff2");
+}
+
+@theme {
+    --font-head: "Head", system-ui, sans-serif;
+    --font-sub: "SubHead", system-ui, sans-serif;
+
+    --color-bg: #f1f1f1;
+    --color-text: #212121;
+    --color-darkgreen: #004d43;
+    --color-green: #cdea68;
+}
